@@ -45,6 +45,8 @@ Specify your API key in the application manifest `android/app/src/main/AndroidMa
 
 ### iOS
 
+This plugin uses Swift Package Manager on iOS. Enable it in your app with `flutter config --enable-swift-package-manager`, set the iOS deployment target to at least **15.0**, and run `flutter pub get`.
+
 Specify your API key in the application delegate `ios/Runner/AppDelegate.m`:
 
 ```objectivec

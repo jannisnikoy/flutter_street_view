@@ -2,7 +2,7 @@ name: flutter_google_street_view
 description: A flutter plugin of google street view in Web, iOS and Android applications.
 repository: https://github.com/zyzdev/flutter_street_view/tree/master/flutter_google_street_view
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
-version: 3.1.4
+version: 3.1.5
 
 environment:
   sdk: ">=2.14.0 <4.0.0"

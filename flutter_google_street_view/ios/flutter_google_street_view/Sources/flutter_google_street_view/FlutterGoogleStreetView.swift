@@ -1,6 +1,7 @@
 import Flutter
 import UIKit
 import GoogleMaps
+import flutter_google_street_view_objc
 import os.log
 
 class FlutterGoogleStreetView: NSObject, FlutterPlatformView {

@@ -1,3 +1,7 @@
+## 3.1.5
+
+* `iOS`: migrate to Swift Package Manager (remove CocoaPods podspec). Requires iOS 15+ and Flutter Swift Package Manager enabled in the host app.
+
 ## 3.1.4
 
 * `Android`:
